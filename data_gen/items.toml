@@ -585,7 +585,7 @@ data_id = 79
 [sun_stone]
 label = "Sun Stone"
 id = 80
-group = "items"
+group = ["items", "evo_items"]
 clas = "bagitem"
 data_id = 80
 classification = "progression"
@@ -593,7 +593,7 @@ classification = "progression"
 [moon_stone]
 label = "Moon Stone"
 id = 81
-group = "items"
+group = ["items", "evo_items"]
 clas = "bagitem"
 data_id = 81
 classification = "progression"
@@ -601,7 +601,7 @@ classification = "progression"
 [fire_stone]
 label = "Fire Stone"
 id = 82
-group = "items"
+group = ["items", "evo_items"]
 clas = "bagitem"
 data_id = 82
 classification = "progression"
@@ -609,7 +609,7 @@ classification = "progression"
 [thunderstone]
 label = "Thunderstone"
 id = 83
-group = "items"
+group = ["items", "evo_items"]
 clas = "bagitem"
 data_id = 83
 classification = "progression"
@@ -617,7 +617,7 @@ classification = "progression"
 [water_stone]
 label = "Water Stone"
 id = 84
-group = "items"
+group = ["items", "evo_items"]
 clas = "bagitem"
 data_id = 84
 classification = "progression"
@@ -625,7 +625,7 @@ classification = "progression"
 [leaf_stone]
 label = "Leaf Stone"
 id = 85
-group = "items"
+group = ["items", "evo_items"]
 clas = "bagitem"
 data_id = 85
 classification = "progression"
@@ -780,7 +780,7 @@ data_id = 106
 [shiny_stone]
 label = "Shiny Stone"
 id = 107
-group = "items"
+group = ["items", "evo_items"]
 clas = "bagitem"
 data_id = 107
 classification = "progression"
@@ -788,7 +788,7 @@ classification = "progression"
 [dusk_stone]
 label = "Dusk Stone"
 id = 108
-group = "items"
+group = ["items", "evo_items"]
 clas = "bagitem"
 data_id = 108
 classification = "progression"
@@ -796,7 +796,7 @@ classification = "progression"
 [dawn_stone]
 label = "Dawn Stone"
 id = 109
-group = "items"
+group = ["items", "evo_items"]
 clas = "bagitem"
 data_id = 109
 classification = "progression"
@@ -804,7 +804,7 @@ classification = "progression"
 [oval_stone]
 label = "Oval Stone"
 id = 110
-group = "items"
+group = ["items", "evo_items"]
 clas = "specialbagitem"
 data_id = 110
 classification = "progression"
@@ -1447,7 +1447,7 @@ data_id = 198
 [kings_rock]
 label = "King's Rock"
 id = 221
-group = "items"
+group = ["items", "evo_items"]
 clas = "specialbagitem"
 data_id = 199
 classification = "progression"
@@ -1483,7 +1483,7 @@ data_id = 203
 [deepseatooth]
 label = "DeepSeaTooth"
 id = 226
-group = "items"
+group = ["items", "evo_items"]
 clas = "specialbagitem"
 data_id = 204
 classification = "progression"
@@ -1491,7 +1491,7 @@ classification = "progression"
 [deepseascale]
 label = "DeepSeaScale"
 id = 227
-group = "items"
+group = ["items", "evo_items"]
 clas = "specialbagitem"
 data_id = 205
 classification = "progression"
@@ -1534,7 +1534,7 @@ data_id = 210
 [metal_coat]
 label = "Metal Coat"
 id = 233
-group = "items"
+group = ["items", "evo_items"]
 clas = "specialbagitem"
 data_id = 211
 classification = "progression"
@@ -1549,7 +1549,7 @@ data_id = 212
 [dragon_scale]
 label = "Dragon Scale"
 id = 235
-group = "items"
+group = ["items", "evo_items"]
 clas = "specialbagitem"
 data_id = 213
 classification = "progression"
@@ -1669,7 +1669,7 @@ data_id = 229
 [upgrade]
 label = "Up-Grade"
 id = 252
-group = "items"
+group = ["items", "evo_items"]
 clas = "specialbagitem"
 data_id = 230
 classification = "progression"
@@ -2153,7 +2153,7 @@ data_id = 298
 [protector]
 label = "Protector"
 id = 321
-group = "items"
+group = ["items", "evo_items"]
 clas = "specialbagitem"
 data_id = 299
 classification = "progression"
@@ -2161,7 +2161,7 @@ classification = "progression"
 [electirizer]
 label = "Electirizer"
 id = 322
-group = "items"
+group = ["items", "evo_items"]
 clas = "specialbagitem"
 data_id = 300
 classification = "progression"
@@ -2169,7 +2169,7 @@ classification = "progression"
 [magmarizer]
 label = "Magmarizer"
 id = 323
-group = "items"
+group = ["items", "evo_items"]
 clas = "specialbagitem"
 data_id = 301
 classification = "progression"
@@ -2177,7 +2177,7 @@ classification = "progression"
 [dubious_disc]
 label = "Dubious Disc"
 id = 324
-group = "items"
+group = ["items", "evo_items"]
 clas = "specialbagitem"
 data_id = 302
 classification = "progression"
@@ -2185,7 +2185,7 @@ classification = "progression"
 [reaper_cloth]
 label = "Reaper Cloth"
 id = 325
-group = "items"
+group = ["items", "evo_items"]
 clas = "specialbagitem"
 data_id = 303
 classification = "progression"
@@ -2193,7 +2193,7 @@ classification = "progression"
 [razor_claw]
 label = "Razor Claw"
 id = 326
-group = "items"
+group = ["items", "evo_items"]
 clas = "specialbagitem"
 data_id = 304
 classification = "progression"
@@ -2201,7 +2201,7 @@ classification = "progression"
 [razor_fang]
 label = "Razor Fang"
 id = 327
-group = "items"
+group = ["items", "evo_items"]
 clas = "specialbagitem"
 data_id = 305
 classification = "progression"
@@ -3030,7 +3030,7 @@ data_id = 421
 [old_rod]
 label = "Old Rod"
 id = 445
-group = "key_items"
+group = ["key_items", "enc_items"]
 clas = "bagitem"
 data_id = 422
 classification = "progression"
@@ -3038,7 +3038,7 @@ classification = "progression"
 [good_rod]
 label = "Good Rod"
 id = 446
-group = "key_items"
+group = ["key_items", "enc_items"]
 clas = "bagitem"
 data_id = 423
 classification = "progression"
@@ -3046,7 +3046,7 @@ classification = "progression"
 [super_rod]
 label = "Super Rod"
 id = 447
-group = "key_items"
+group = ["key_items", "enc_items"]
 clas = "bagitem"
 data_id = 424
 classification = "progression"
@@ -3701,7 +3701,7 @@ data_id = 514
 [linking_cord]
 label = "Linking Cord"
 id = 538
-group = "key_items"
+group = ["key_items", "evo_items"]
 clas = "bagitem"
 classification = "progression"
 data_id = 515
@@ -3923,14 +3923,14 @@ group = "sound"
 id = 24
 label = "Hoenn Sound"
 clas = "special"
-group = "sound"
+group = ["sound", "enc_items"]
 classification = "progression"
 
 [sinnoh_sound]
 id = 25
 label = "Sinnoh Sound"
 clas = "special"
-group = "sound"
+group = ["sound", "enc_items"]
 classification = "progression"
 
 [hm_reader]
